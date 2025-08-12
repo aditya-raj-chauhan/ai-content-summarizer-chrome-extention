@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article Summarizer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f6ff; /* soft light purple background */
+      padding: 20px;
+      width: 320px;
+      border-radius: 16px;
+    }
+
+    #container {
+      background-color: white;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    #summarize-btn {
+      margin-top: 10px;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      background-color: #8a73ff; /* lavender purple */
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.2s ease-in-out;
+    }
+
+    #summarize-btn:hover {
+      background-color: #7a63f2; /* darker purple on hover */
+    }
+
+    #summary {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #333;
+      background-color: #f0edff; /* light purple box */
+      padding: 12px;
+      border-radius: 8px;
+      text-align: left;
+      min-height: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <button id="summarize-btn">Summarize Article</button>
+    <div id="summary"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
